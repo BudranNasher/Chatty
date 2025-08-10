@@ -1,0 +1,26 @@
+/* Additional custom styles */
+.chat-message {
+  animation: slideUp 0.3s ease-out;
+}
+
+.typing-indicator {
+  animation: pulse-slow 2s infinite;
+}
+
+.gradient-border {
+  background: linear-gradient(90deg, #eab308, #facc15, #fde047);
+  background-size: 200% 200%;
+  animation: gradient 3s ease infinite;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
